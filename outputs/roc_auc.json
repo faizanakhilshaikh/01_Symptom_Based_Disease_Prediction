@@ -1,0 +1,6 @@
+{
+  "strategy": "one-vs-rest",
+  "average": "macro",
+  "roc_auc": 1.0,
+  "note": "Macro one-vs-rest ROC-AUC calculated from held-out class probabilities."
+}

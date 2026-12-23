@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),F1 (weighted),CV macro F1,Best parameters
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 100}"
+K-Nearest Neighbors,1.0,1.0,1.0,1.0,1.0,0.9901626016260163,"{""classifier__n_neighbors"": 3, ""classifier__weights"": ""uniform""}"
+SVM,0.9672131147540983,0.9552845528455284,0.9634146341463414,0.9544715447154472,0.960655737704918,0.9709918699186991,"{""classifier__estimator__C"": 1, ""classifier__estimator__kernel"": ""linear""}"
+Decision Tree,0.6721311475409836,0.5921409214092141,0.6097560975609756,0.5715447154471545,0.6475409836065574,0.6312596212108408,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2}"

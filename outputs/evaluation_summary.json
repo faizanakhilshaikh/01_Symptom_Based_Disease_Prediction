@@ -1,0 +1,17 @@
+{
+  "diagnostics": {
+    "source_rows": 4920,
+    "duplicates_removed": 4616,
+    "cleaned_rows": 304,
+    "disease_count": 41,
+    "symptom_count": 131,
+    "missing_values_after_cleaning": 0
+  },
+  "best_model": "Random Forest",
+  "selection_rule": "highest five-fold cross-validation macro F1; holdout metrics are reported independently",
+  "train_rows": 243,
+  "test_rows": 61,
+  "test_roc_auc_ovr_macro": 1.0,
+  "roc_auc_note": "Macro one-vs-rest ROC-AUC calculated from held-out class probabilities.",
+  "limitation": "The curated dataset has highly structured symptom combinations that can be unusually separable. Exact duplicate cases were removed before splitting, but only a few distinct records remain per disease and the 61-row holdout is small. A perfect score is therefore unstable and does not establish real-world diagnostic performance or generalize to new populations."
+}
